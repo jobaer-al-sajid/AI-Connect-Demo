@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b1120">
+
+  <title>Sajid AI | Intelligent Assistant</title>
+
+  <link rel="stylesheet" href="/css/style.css">
+  <script src="/js/app.js" defer></script>
+</head>
+
+<body>
+  <div class="app">
+
+    <!-- Header -->
+    <header class="app-header">
+      <div class="brand">
+        <div class="brand-icon">S</div>
+        <div class="brand-info">
+          <h1>Sajid AI</h1>
+          <span>Intelligent Assistant</span>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <div class="status-indicator">
+          <span class="status-dot"></span>
+          <span>AI Assistant</span>
+        </div>
+        <button
+          type="button"
+          id="clear-chat"
+          class="clear-button"
+          title="Clear conversation">
+          New Chat
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Chat -->
+    <main class="chat-main">
+      <section
+        id="chat-box"
+        class="chat-messages"
+        role="log"
+        aria-live="polite"
+        aria-label="Chat conversation">
+
+        <div class="welcome-screen" id="welcome-screen">
+          <div class="welcome-icon">✦</div>
+          <h2>How can I help you today?</h2>
+          <p>
+            Ask questions, explore ideas, write code,
+            or learn something new.
+          </p>
+
+          <div class="suggestions">
+            <button
+              type="button"
+              class="suggestion"
+              data-prompt="Explain artificial intelligence in simple terms.">
+              ✨ Explain AI
+            </button>
+
+            <button
+              type="button"
+              class="suggestion"
+              data-prompt="Help me learn JavaScript step by step.">
+              💻 Learn JavaScript
+            </button>
+
+            <button
+              type="button"
+              class="suggestion"
+              data-prompt="What is machine learning?">
+              🧠 Machine Learning
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Input Area -->
+      <div class="composer-area">
+        <form id="chat-form" class="chat-form">
+          <label for="user-input" class="sr-only">
+            Your message
+          </label>
+
+          <textarea
+            id="user-input"
+            placeholder="Message Sajid AI..."
+            rows="1"
+            maxlength="4000"
+            required></textarea>
+
+          <button
+            type="submit"
+            id="send-btn"
+            class="send-button"
+            aria-label="Send message">
+            ➤
+          </button>
+        </form>
+
+        <div class="composer-footer">
+          <span id="status" role="status">Ready to chat</span>
+         
+        </div>
+      </div>
+    </main>
+
+  </div>
+</body>
+</html>
